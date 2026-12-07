@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms camelus_low_bandwidth_sync_reentrancy_blocked
+#print axioms camelus_low_bandwidth_sync_underpaid_rejected
+#print axioms camelus_low_bandwidth_sync_zero_owner_rejected
+#print axioms camelus_low_bandwidth_sync_mint_preserves_cap
+#print axioms camelus_low_bandwidth_sync_mint_conserves_supply_diff
+end LeanVerify
